@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://peacocktv-com-tv.github.io/sitemap.xml
+
